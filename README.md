@@ -79,7 +79,7 @@ lib/
 
 1. **Navigate to project directory**
    ```bash
-   cd "/home/akshat/Documents/Flutter apps/lingobreeze"
+   cd "/lingobreeze"
    ```
 
 2. **Get dependencies**
